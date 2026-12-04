@@ -13,11 +13,10 @@ The IT’IS Foundation's contribution to SPARC was to constitute the SIM-Core �
 {{< /modal-image >}}
 *Modeling of a closed-loop vagus nerve stimulation implant to restore cardiovascular control in transplant patients: a) SPARC histological data is segmented and b) extruded along pre-traced nerve trajectories in a NEUROCOUPLE model; c) a stimulating TIME and a recording cuff electrode are integrated in the nerve model in accordance with d) the experimental setup; e) integrated heterogeneous populations of electrophysiological fiber models are exposed to a simulated electric field; f) recruitment curves are predicted; g) measured compound action potential (CAP) signals are compared to h) simulated CAPs to validate the model; i) the neural interface model is coupled to a model of cardiovascular regulation, and a deep neural network (DNN) is trained to predict cardiovascular responses to stimulation. The DNN serves as internal model for model predictive control, enabling regulation of heart rhythm and blood pressure; the entire pipeline was implemented on the o²S²PARC platform.*
 
+* Mapping: SPARC produced the first cross-species, cross-organ connectivity maps of the ANS and later, during SPARC Phase 2, focused efforts on detailed structural and functional mapping of the human vagus nerve
+* Technology: SPARC scientists developed widely adopted tools, including the o²S²PARC computational modeling platform and physical devices such as [UroMOCA](https://ieeexplore.ieee.org/document/9967317) and [Fecobionics](https://www.sciencedirect.com/science/article/pii/S2667008923000393), as well as open-source implantable device platforms such as [OpenNerve](https://opennerve.org/) and [Networked Neuroprosthesis](https://www.metrohealth.org/en/research/center-for-rehabilitation-research/research-topics/networked-neuroprosthesis/)
+* Translation: Pre-clinical and clinical studies advanced neuromodulation therapies for conditions such as atrial fibrillation, overactive bladder, and gastroparesis, and multi-function neuromodulation devices were supported to near clinical readiness
+* Data infrastructure: The [SPARC Portal](https://sparc.science/), built to provide a FAIR open-data ecosystem of standards and tools – more than 400 datasets with 86+ terabytes of data – that are now available for reuse in other NIH initiatives, ensuring that the program's resources and impact continue beyond the SPARC 2025 end date
+* The IT’IS Foundation established the o²S²PARC platform and standards to enable collaborative, FAIR, reproducible, and sustainable development, publication, and execution of computational models throughout SPARC, and o²S²PARC continues to serve the neurosciences and broader life-sciences community
 
-
-
-
-
-
-
-
+[ACCESS ARTICLE ONLINE](https://link.springer.com/article/10.1186/s42234-026-00213-z)
