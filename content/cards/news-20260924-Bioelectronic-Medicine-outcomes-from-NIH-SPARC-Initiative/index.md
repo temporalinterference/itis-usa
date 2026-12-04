@@ -1,5 +1,5 @@
 ---
-title: Accelerating the Development of Bioelectronic Medicine: Outcomes and Innovations from the NIH SPARC Initiative (Bioelectronic Med)
+title: Accelerating the Development of Bioelectronic Medicine - Outcomes and Innovations from the NIH SPARC Initiative (Bioelectronic Med)
 ---
 
 September 24, 2026
