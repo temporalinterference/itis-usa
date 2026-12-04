@@ -17,6 +17,7 @@ News
 {{< card-holder >}}
 <!-- {{< card news-20260218-KPRF >}} -->
 {{< card news-20261026-SPARC-award >}}
+{{< card news-20260924-Bioelectronic-Medicine-outcomes-from-NIH-SPARC-Initiative >}}
 {{< card news-20260319-ITIS-Annual-Report-2025 >}}
 {{< card news-20260218-KPRF >}}
 {{< card news-20260204-Esra-on-board >}}
