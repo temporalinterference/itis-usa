@@ -7,6 +7,8 @@ The [IEC TC106](https://www.iec.ch/dyn/www/f?p=103:7:0::::FSP_ORG_ID,FSP_LANG_I
 
 Two revised standards have been published within the last 2 months:
 
+ADD BULLETS + LINKS...
+
 {{< modal-image news-20261026-Advancing-IEC-and-IEEE-Standards-in-Cupertino-2.jpg >}}
 {{< /modal-image >}}
 *Participants of the IEC TC106 and IEEE ICES TC34 meetings in Cupertino, USA.*
