@@ -1,5 +1,5 @@
 ---
-
+id: news-20261028-Advancing-IEC-IEEE-Standards-in-Cupertino
 ---
 ## Progress Update - Advancing IEC TC 106 & IEEE TC34 Standards in Cupertino
 
@@ -22,3 +22,6 @@ Also, two other draft standards will be submitted to IEC and IEEE for NC comment
 
 IT’IS presented multiple contributions helping to close gaps in these draft standards, including a proposal for a robust and efficient validation sampling method for SAR measurement systems. This method significantly reduces testing time by leveraging spatial SAR (sSAR) assessments and the recently adopted pattern-matching procedure developed by IT’IS.
 
+{{< modal-image news-20261028-Advancing-IEC-and-IEEE-Standards-in-Cupertino-2.jpg >}}
+{{< /modal-image >}}
+*Participants of the IEC TC106 and IEEE ICES TC34 meetings in Cupertino, USA.*
