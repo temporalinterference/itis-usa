@@ -20,7 +20,7 @@ Also, two other draft standards will be submitted to IEC and IEEE for NC comment
 * [IEC/IEEE 63184](https://webstore.iec.ch/en/publication/62149) ED2: Assessment of exposure from wireless power transfer (WPT) systems
 * [IEC/IEEE 63480](https://www.iec.ch/dyn/www/f?p=103:52:355685131391::::FSP_ORG_ID,FSP_DOC_ID,FSP_DOC_PIECE_ID,FSP_PREV_APP_ID:1303,1120582,397872): Assessment of exposure from radiative WPT systems
 
-The IT’IS Foundation presented multiple contributions helping to close gaps in these draft standards, including a proposal for a robust and efficient validation sampling method for SAR measurement systems. This method significantly reduces testing time by leveraging spatial SAR (sSAR) assessments and the recently adopted pattern-matching procedure developed by IT’IS.
+IT’IS presented multiple contributions helping to close gaps in these draft standards, including a proposal for a robust and efficient validation sampling method for SAR measurement systems. This method significantly reduces testing time by leveraging spatial SAR (sSAR) assessments and the recently adopted pattern-matching procedure developed by IT’IS.
 
 {{< modal-image news-20261026-Advancing-IEC-and-IEEE-Standards-in-Cupertino-2.jpg >}}
 {{< /modal-image >}}
