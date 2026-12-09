@@ -1,5 +1,5 @@
 ---
-id: news-20261026-Advancing-IEC-IEEE-Standards-in-Cupertino
+
 ---
 ## Progress Update - Advancing IEC TC 106 & IEEE TC34 Standards in Cupertino
 
